@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "label": "deploy",
-  "message": "live · Dec 16",
+  "message": "live · Dec 18",
   "color": "brightgreen",
   "cacheSeconds": 1800,
   "namedLogo": "githubactions",
